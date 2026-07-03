@@ -33,6 +33,8 @@ Currently Learning
 <img src="https://img.shields.io/badge/Algorithms-F97316?style=flat-square"/>
 <img src="https://img.shields.io/badge/OOP-8B5CF6?style=flat-square"/>
 <img src="https://img.shields.io/badge/Data%20Science-10B981?style=flat-square"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white"/>
 
 </p>
 
