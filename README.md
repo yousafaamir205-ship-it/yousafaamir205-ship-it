@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile.png" width="180" style="border-radius:50%;" alt="Muhammad Yousaf"/>
+<img src="./assets/YousafPIC3.png" width="180" style="border-radius:50%;" alt="Muhammad Yousaf"/>
 
 # Muhammad Yousaf
 
