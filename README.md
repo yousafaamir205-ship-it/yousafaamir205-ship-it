@@ -1,186 +1,216 @@
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Muhammad%20Yousaf&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20%7C%20Data%20Analytics%20%7C%20AI%2FML&descAlignY=55&descSize=16" width="100%" alt="Profile Header"/>
-</p>
+<div align="center">
 
-<h1 align="center">Hi, I'm Muhammad Yousaf</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24c6dc&height=230&section=header&text=M.%20Yousaf&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=CS%20Student%20%E2%80%A2%20Data%20%26%20AI%20Explorer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Muhammad Yousaf Header"/>
 
-<h3 align="center">Computer Science Student | Data Analyst | Python Developer | AI Enthusiast</h3>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=24C6DC&center=true&vCenter=true&width=640&lines=Computer+Science+Student;Building+AI+and+Data+Projects;Turning+Raw+Data+into+Insights;Exploring+Machine+Learning+and+Deep+Learning;Building+One+Project+at+a+Time" alt="Typing SVG"/>
+</a>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Turning+Data+into+Meaningful+Insights;Building+with+Python+and+SQL;Creating+Interactive+Dashboards;Exploring+AI+and+Machine+Learning" alt="Typing SVG"/>
-</p>
+<br/><br/>
 
-<p align="center">
-  <a href="https://github.com/yousafaamir205-ship-it">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/muhammad-yousaf-8b0a79421">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.kaggle.com/muhammad1yousaf">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
-  </a>
-  <a href="mailto:yousafaamir205@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+![Profile Views](https://komarev.com/ghpvc/?username=yousafaamir205-ship-it&color=24c6dc&style=for-the-badge&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/yousafaamir205-ship-it?style=for-the-badge&logo=github&color=302b63)
+![Location](https://img.shields.io/badge/Lahore-Pakistan-0f0c29?style=for-the-badge&logo=googlemaps&logoColor=24c6dc)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yousafaamir205-ship-it&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-</p>
+</div>
 
 ---
 
-<img align="right" width="260" src="https://github.com/yousafaamir205-ship-it.png" alt="Muhammad Yousaf"/>
+## `> who Am I?`
 
-## About Me
+```python
+class Yousaf:
+    def __init__(self):
+        self.name = "Muhammad Yousaf"
+        self.role = "Computer Science Student"
+        self.university = "University of Lahore"
+        self.location = "Lahore, Pakistan"
 
-I'm **Muhammad Yousaf**, a Computer Science student passionate about programming, data analytics, and artificial intelligence.
+        self.languages = [
+            "Python", "C++", "SQL", "JavaScript", "PHP","Julia"
+        ]
 
-I enjoy transforming raw data into meaningful insights and developing practical software solutions.
+        self.focus = [
+            "Data Analytics",
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Deep Learning",
+            "Software Development"
+        ]
 
-- Currently pursuing Computer Science.
-- Working with Python, C++, SQL, and JavaScript.
-- Interested in Data Analytics and Machine Learning.
-- Developing interactive Tableau dashboards.
-- Exploring Deep Learning, Computer Vision, and LLMs.
-- Learning through hands-on projects and experimentation.
+        self.tools = [
+            "VSCODE", "Oracle APEX", "Power BI", "Excel",
+            "Jupyter", "GitHub",
+        ]
 
-<br clear="right"/>
-
----
-
-## Technical Skills
-
-### Programming Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,r" alt="Programming Languages"/>
-</p>
-
-### Data Analytics and Visualization
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn"/>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
-</p>
-
-### Databases and Development Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,jupyter,flask" alt="Development Tools"/>
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle"/>
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
-</p>
-
----
-
-## Areas of Interest
-
-| Area | Focus |
-|---|---|
-| Data Analytics | Data cleaning, EDA, visualization |
-| Machine Learning | Model development and evaluation |
-| Deep Learning | Neural networks and computer vision |
-| Artificial Intelligence | LLMs and intelligent applications |
-| Software Development | Python, C++, JavaScript |
-| Databases | SQL and database management |
+    def current_mission(self):
+        return "Learn, build, experiment, and improve."
+```
 
 ---
 
 ## Featured Projects
 
-### Data Analytics
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**[Tableau Dashboards](https://github.com/yousafaamir205-ship-it/Tableau-Dashboards)**
+### Fight Detection Using Deep Learning
 
-Interactive dashboards developed using Tableau.
+Research project exploring video-based fight detection using **3D CNN and Transformer-based architectures**.
 
-**[Data Analysis System](https://github.com/yousafaamir205-ship-it/Data-analysis-system)**
+Working with video datasets and experimenting with model training, evaluation, and classification.
 
-A Python-based data analysis project.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-24C6DC?style=flat-square)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-302B63?style=flat-square)
 
-### Python and AI
+</td>
+<td width="50%" valign="top">
 
-**[ChatBots](https://github.com/yousafaamir205-ship-it/ChatBots)**
+### AI Data Analytics Platform
 
-Python projects exploring chatbot development.
+A Python-based platform designed to process uploaded datasets and support automated data analysis.
 
-**AI Fight Detection Research**
+Exploring EDA, visualizations, machine learning, and analytical reporting.
 
-Video-based fight detection using 3D CNN and Transformer-based approaches.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Data Analytics](https://img.shields.io/badge/Data%20Analytics-24C6DC?style=flat-square)
 
-### Programming and Databases
+</td>
+</tr>
 
-**[Python](https://github.com/yousafaamir205-ship-it/python)**
+<tr>
+<td width="50%" valign="top">
 
-Python programming practice and projects.
+### Tableau Dashboards
 
-**[SQL](https://github.com/yousafaamir205-ship-it/sql)**
+A collection of interactive dashboards developed using Tableau, focusing on data visualization and communicating insights.
 
-SQL and database practice.
+[View Repository](https://github.com/yousafaamir205-ship-it/Tableau-Dashboards)
 
-**[Jupyter](https://github.com/yousafaamir205-ship-it/jupyter)**
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Data Visualization](https://img.shields.io/badge/Data%20Visualization-302B63?style=flat-square)
 
-Programming and data experimentation notebooks.
+</td>
+<td width="50%" valign="top">
+
+### YChatBot
+
+A Python-based chatbot project exploring knowledge-based conversational systems, response retrieval, and chatbot development.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![AI](https://img.shields.io/badge/Artificial%20Intelligence-24C6DC?style=flat-square)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### Nexora Games
+
+A PHP and MySQL-based gaming website with game listings, categories, and an administrative management system.
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### Oracle APEX Database Projects
+
+Working on database-driven applications using Oracle APEX, SQL, PL/SQL, views, procedures, and triggers.
+
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Currently Learning
+## Tech Arsenal
 
-- Machine Learning and Deep Learning
-- Computer Vision and video classification
-- AI applications and LLMs
-- Advanced SQL and database development
-- Data storytelling and dashboard design
+<div align="center">
+
+### Programming Languages
+
+![Python](https://skillicons.dev/icons?i=python,cpp,js,php&theme=dark)
+
+### Data Analytics and Machine Learning
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+### Data Visualization
+
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+### Databases and Tools
+
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Git](https://skillicons.dev/icons?i=git,github,vscode,jupyter&theme=dark)
+
+</div>
 
 ---
 
-## GitHub Statistics
+## Currently Exploring
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=yousafaamir205-ship-it&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yousafaamir205-ship-it&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
+- Deep Learning and Computer Vision
+- Transformer-based architectures
+- AI applications and Large Language Models
+- Exploratory Data Analysis
+- Advanced SQL and PL/SQL
+- Data visualization and storytelling
+- Software and web application development
 
-## Contribution Streak
+---
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yousafaamir205-ship-it&theme=tokyonight&hide_border=true" alt="Contribution Streak"/>
-</p>
+## GitHub Stats
 
-## GitHub Achievements
+<div align="center">
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=yousafaamir205-ship-it&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5" alt="GitHub Trophies"/>
-</p>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=yousafaamir205-ship-it&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=24c6dc&icon_color=24c6dc&text_color=ffffff" alt="GitHub Stats"/>
 
-## Contribution Activity
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yousafaamir205-ship-it&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=24c6dc&text_color=ffffff" alt="Top Languages"/>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yousafaamir205-ship-it&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Activity"/>
-</p>
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=yousafaamir205-ship-it&theme=tokyonight&hide_border=true&background=0f0c29&ring=24c6dc&fire=24c6dc&currStreakLabel=24c6dc" alt="Contribution Streak"/>
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=yousafaamir205-ship-it&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1" alt="GitHub Trophies"/>
+
+</div>
 
 ---
 
 ## Connect With Me
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-yousaf-8b0a79421">LinkedIn</a> |
-  <a href="https://www.kaggle.com/muhammad1yousaf">Kaggle</a> |
-  <a href="mailto:yousafaamir205@gmail.com">Email</a>
-</p>
+<div align="center">
 
-<p align="center">
-  <strong>Learning continuously. Building practically. Exploring intelligently.</strong>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-yousaf-8b0a79421)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/muhammad1yousaf)
+[![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/earner/earned/share/29b2085b-7a7a-4945-9140-ab3d515c97a6)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yousafaamir205@gmail.com)
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" alt="Footer"/>
-</p>
+<br/>
+
+> "Learning continuously. Building practically. Exploring intelligently."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24c6dc,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="Footer"/>
+
+</div>
