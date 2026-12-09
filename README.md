@@ -1,10 +1,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24c6dc&height=230&section=header&text=M.%20Yousaf&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=CS%20Student%20%E2%80%A2%20Data%20%26%20AI%20Explorer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Muhammad Yousaf Header"/>
+<h1>M. Yousaf</h1>
+<h3>Computer Science Student • Data & AI Explorer</h3>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=24C6DC&center=true&vCenter=true&width=640&lines=Computer+Science+Student;Building+AI+and+Data+Projects;Turning+Raw+Data+into+Insights;Exploring+Machine+Learning+and+Deep+Learning;Building+One+Project+at+a+Time" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=22&amp;pause=1000&amp;color=24C6DC&amp;center=true&amp;vCenter=true&amp;width=640&amp;lines=Computer+Science+Student;Building+AI+and+Data+Projects;Turning+Raw+Data+into+Insights;Exploring+Machine+Learning+and+Deep+Learning;Building+One+Project+at+a+Time" alt="Typing SVG"/>
 </a>
 
 <br/><br/>
@@ -28,7 +29,7 @@ class Yousaf:
         self.location = "Lahore, Pakistan"
 
         self.languages = [
-            "Python", "C++", "SQL", "JavaScript", "PHP","Julia"
+            "Python", "C++", "SQL", "JavaScript", "PHP", "Julia"
         ]
 
         self.focus = [
@@ -41,7 +42,7 @@ class Yousaf:
 
         self.tools = [
             "VSCODE", "Oracle APEX", "Power BI", "Excel",
-            "Jupyter", "GitHub",
+            "Jupyter", "GitHub"
         ]
 
     def current_mission(self):
@@ -109,6 +110,9 @@ A Python-based chatbot project exploring knowledge-based conversational systems,
 <tr>
 <td width="50%" valign="top">
 
+<tr>
+<td width="50%" valign="top">
+
 ### Nexora Games
 
 A PHP and MySQL-based gaming website with game listings, categories, and an administrative management system.
@@ -117,16 +121,7 @@ A PHP and MySQL-based gaming website with game listings, categories, and an admi
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 </td>
-<td width="50%" valign="top">
-
-### Oracle APEX Database Projects
-
-Working on database-driven applications using Oracle APEX, SQL, PL/SQL, views, procedures, and triggers.
-
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
-
-</td>
+</tr>
 </tr>
 </table>
 
@@ -178,21 +173,15 @@ Working on database-driven applications using Oracle APEX, SQL, PL/SQL, views, p
 
 ---
 
+
 ## GitHub Stats
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=yousafaamir205-ship-it&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=24c6dc&icon_color=24c6dc&text_color=ffffff" alt="GitHub Stats"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=yousafaamir205-ship-it&amp;theme=tokyonight&amp;hide_border=true&amp;background=0f0c29&amp;ring=24c6dc&amp;fire=24c6dc&amp;currStreakLabel=24c6dc" alt="Contribution Streak"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yousafaamir205-ship-it&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=24c6dc&text_color=ffffff" alt="Top Languages"/>
+</div>
 
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yousafaamir205-ship-it&theme=tokyonight&hide_border=true&background=0f0c29&ring=24c6dc&fire=24c6dc&currStreakLabel=24c6dc" alt="Contribution Streak"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=yousafaamir205-ship-it&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1" alt="GitHub Trophies"/>
 
 </div>
 
@@ -210,7 +199,5 @@ Working on database-driven applications using Oracle APEX, SQL, PL/SQL, views, p
 <br/>
 
 > "Learning continuously. Building practically. Exploring intelligently."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24c6dc,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="Footer"/>
 
 </div>
